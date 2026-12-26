@@ -10,7 +10,7 @@
 ## 快速开始
 
 ### 直接使用（推荐分发方式）
-从 GitHub Releases 下载 **`米家桌面版.exe`**（单文件绿色版，无需安装 Python）或 **`米家桌面版_Setup_1.1.0.exe`**（安装包）。
+从 GitHub Releases 下载 **`mihome-desktop-1.1.0-portable.exe`**（单文件绿色版，无需安装 Python）或 **`mihome-desktop-1.1.0-setup.exe`**（安装包）。
 从源码运行也可以用根目录的 **`启动米家桌面版.bat`**（本质是 `pythonw main.py`，需 PATH 里有 Python）。
 
 > 注：EXE 未做代码签名，首次运行 Windows SmartScreen 可能提示
@@ -171,8 +171,8 @@ python tools\test_press_anim.py         # 动画对象销毁后的鼠标事件�
 
 ```
 米家桌面版/
-├── 米家桌面版.exe            # 打包产物（不随仓库提交，见 Releases）
-├── 米家桌面版_Setup_1.1.0.exe # 安装包（不随仓库提交，见 Releases）
+├── 米家桌面版.exe            # 本地打包产物（不随仓库提交；Releases 上名为 mihome-desktop-1.1.0-portable.exe）
+├── 米家桌面版_Setup_1.1.0.exe # 本地安装包（不随仓库提交；Releases 上名为 mihome-desktop-1.1.0-setup.exe）
 ├── main.py                  # 入口：无边框窗口 / 页面栈转场 / 底部 Tab / 截图与调试模式
 ├── 启动米家桌面版.bat        # 源码启动（pythonw main.py）
 ├── build_exe.bat            # 一键打包单文件 EXE（务必保持 CRLF 换行）
