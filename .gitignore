@@ -1,0 +1,15 @@
+# 构建产物（安装包 / 绿色版发布在 GitHub Releases，不入库）
+build/
+dist/
+*.exe
+*.log
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# 本机调试截图与只在本机有意义的个人记录
+shots/
+DEVLOG.md
+tools/_ascii_*.py
+tools/icon_urls.txt
